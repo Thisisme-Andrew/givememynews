@@ -1,0 +1,48 @@
+# Secrets (never commit these)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg
+*.egg-info/
+.eggs/
+*.whl
+build/
+dist/
+wheels/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+*.cover
+htmlcov/
+
+# Local database and state
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated output (dry-run emails, local LLM response cache)
+output/
+.cache/
+*.log
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*~
+*.swp
