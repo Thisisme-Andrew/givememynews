@@ -1,5 +1,5 @@
 def main():
-    print("Hello from news-aggregator!")
+    print("Hello from givememynews!")
 
 
 if __name__ == "__main__":
