@@ -1,0 +1,41 @@
+# Example config for givememynews.
+# Copy to config/config.yaml and edit for local use. Secrets stay in .env.
+
+user:
+  timezone: "Asia/Tokyo"
+
+delivery:
+  frequency: "daily"      # currently only daily is supported
+  times: ["07:00"]        # list of times to send the digest, in 24-hour format
+  email: "me@example.com" # email to send the digest to
+
+briefing:
+  max_articles: 15
+  summary_length: "medium"
+  group_by_topic: true
+
+topics:
+  - name: "Artificial Intelligence"
+    priority: 1
+    keywords:
+      - "AI agents"
+      - "LLM developments"
+
+sources:
+  - name: "Reuters"
+    enabled: true
+  - name: "Associated Press"
+    enabled: true
+  - name: "BBC"
+    enabled: false
+
+search:
+  lookback_hours: 24
+  overlap_hours: 3
+  max_queries_per_topic: 5
+  max_results_per_query: 20
+  max_queries_per_run: 30
+
+ai:
+  provider: "anthropic"
+  article_summary_length: 150
