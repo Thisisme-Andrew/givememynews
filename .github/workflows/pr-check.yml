@@ -1,0 +1,13 @@
+name: pr-check
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize]
+permissions: {}
+jobs:
+  # check the title follows convetion
+  pr-title:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          TITLE: ${{ github.event.pull_request.title }}
+        run: echo "$TITLE" | grep -Eq '^(feat|fix|docs|test|refactor|chore|ci)(\([a-z0-9-]+\))?!?: .+'
