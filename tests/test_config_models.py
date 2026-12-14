@@ -1,4 +1,4 @@
-"""Tests for Pydantic config models (dict input; no YAML loader yet)."""
+"""Tests for Pydantic config models (dict input)."""
 
 from __future__ import annotations
 
